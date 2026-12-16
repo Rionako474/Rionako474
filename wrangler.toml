@@ -10,7 +10,7 @@ run_worker_first = true
 [[d1_databases]]
 binding = "DB"
 database_name = "vanmusic-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = database_id = "401b89bc-3567-40dc-b9de-8b39a54c178f"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
